@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Polizei Heilbronn</title>
+  <meta name="description" content="Offizielle Informationsseite der Polizei Heilbronn (Beispielversion mit Platzhaltern).">
+  <style>
+    :root{--accent:#003366;--muted:#555;--bg:#f4f5f8}
+    *{box-sizing:border-box}
+    body{font-family:Arial, Helvetica, sans-serif; margin:0; background:var(--bg); color:#0b1a2b}
+    header{background:var(--accent);color:#fff}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .brand h1{font-size:22px;margin:0}
+    nav{margin-left:auto}
+    nav a{margin-left:16px;color:#fff;text-decoration:none;font-weight:600}
+    nav a:hover{text-decoration:underline}
+    .hero{padding:40px 0;text-align:center}
+    .hero h2{font-size:28px;margin-bottom:8px}
+    .hero p{color:var(--muted)}
+    .card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.05)}
+    .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
+    .small{font-size:14px;color:var(--muted)}
+    footer{padding:20px 0;color:var(--muted);background:#e9ebef;margin-top:40px; text-align:center;}
+    form input, form textarea{width:100%;padding:10px;border-radius:6px;border:1px solid #ccc;margin-top:8px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border:none;border-radius:6px;font-weight:bold;cursor:pointer}
+    .btn:hover{background:#00264d}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <h1>Polizei Heilbronn</h1>
+      </div>
+      <nav>
+        <a href="#home">Start</a>
+        <a href="#news">Meldungen</a>
+        <a href="#services">Bürger-Service</a>
+        <a href="#career">Karriere</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <h2>Willkommen bei der Polizei Heilbronn</h2>
+      <p>Ihre Sicherheit ist unser Auftrag. Hier finden Sie aktuelle Informationen, Ansprechpartner und Serviceangebote.</p>
+    </section>
+
+    <section id="news">
+      <h2>Aktuelle Meldungen</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>Verkehrskontrollen in der Innenstadt</h3>
+          <p class="small">Am 12. August 2025 wurden verstärkte Verkehrskontrollen durchgeführt, um die Sicherheit aller Verkehrsteilnehmer zu erhöhen.</p>
+        </div>
+        <div class="card">
+          <h3>Informationsabend zum Einbruchschutz</h3>
+          <p class="small">Am 5. August 2025 fand eine Informationsveranstaltung mit Tipps und Beratungsangeboten für Bürgerinnen und Bürger statt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" style="margin-top:28px">
+      <h2>Bürger-Service</h2>
+      <div class="grid3">
+        <div class="card">
+          <h4>Notruf & Soforthilfe</h4>
+          <p class="small">Wählen Sie im Notfall 110. Wir sind rund um die Uhr für Sie da.</p>
+        </div>
+        <div class="card">
+          <h4>Präventionsarbeit</h4>
+          <p class="small">Informationen und Beratungen zur Vorbeugung von Straftaten.</p>
+        </div>
+        <div class="card">
+          <h4>Verkehrssicherheit</h4>
+          <p class="small">Aktionen und Kontrollen zur Erhöhung der Sicherheit im Straßenverkehr.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="career" style="margin-top:28px">
+      <h2>Karriere & Ausbildung</h2>
+      <div class="card">
+        <p class="small">Informieren Sie sich über Ausbildungsmöglichkeiten, offene Stellen und Bewerbungsverfahren bei der Polizei Baden-Württemberg.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Kontakt</h2>
+      <div class="card">
+        <p class="small">Eigentümer: Oliver Brenner<br>Polizei Heilbronn<br>Max-Muster-Straße 1<br>74072 Heilbronn<br>Tel.: 07131 123456<br>E-Mail: <a href="mailto:reichp796@gmail.com">reichp796@gmail.com</a></p>
+        <form>
+          <label>Ihr Name
+            <input type="text" placeholder="Vorname Nachname" required>
+          </label>
+          <label>E-Mail
+            <input type="email" placeholder="name@beispiel.de" required>
+          </label>
+          <label>Nachricht
+            <textarea rows="6" placeholder="Ihre Nachricht"></textarea>
+          </label>
+          <p class="small" style="margin-top:10px;">Hinweis: Kontaktanfragen gehen an Oliver Brenner (<a href="mailto:reichp796@gmail.com">reichp796@gmail.com</a>). Dies ist eine Beispielseite ohne tatsächlichen Nachrichtenversand.</p>
+          <button class="btn" type="submit">Nachricht senden</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© Polizei Heilbronn — Eigentümer: Oliver Brenner — <a href="mailto:reichp796@gmail.com">reichp796@gmail.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
